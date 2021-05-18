@@ -1,4 +1,3 @@
-Welcome to the eca wiki!
 ==========================
 
 CLICK TO VISIT OUR ONLINE SHOP [https://t.co/Qse6Z4Zpnt](https://t.co/Qse6Z4Zpnt)
